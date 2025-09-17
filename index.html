@@ -1,0 +1,161 @@
+<html>
+
+<head>
+    <title>Attendance</title>
+</head>
+<style>
+    body {
+        background-color: rgb(196, 192, 192);
+    }
+
+    #navbar {
+        height: 40px;
+        width: 100%;
+        background-color: rgb(63, 61, 61);
+        box-shadow: 1px 1px 1ch rgb(0, 0, 0), 1px 1px 1ch rgb(0, 0, 0), 1px 1px 1ch rgb(0, 0, 0), 1px 1px 1ch rgb(0, 0, 0);
+        border-radius: 9px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    #logoside {
+        width: 10%;
+        height: 40px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+
+
+    #dataside {
+        width: 50%;
+        height: 40px;
+        display: flex;
+        justify-content: space-around;
+        align-items: center;
+    }
+
+
+
+    #dataside div {
+        height: 27px;
+        width: 80px;
+        background-color: rgb(101, 97, 97);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        border-radius: 20px;
+        box-shadow: 1px 1px 0.2ch white, 1px 1px 0.2ch white, 1px 1px 0.2ch white, 1px 1px 0.2ch white;
+
+
+    }
+
+    a {
+        text-decoration: none;
+        color: white;
+
+    }
+
+    #space {
+        width: 40%;
+        height: 40px;
+    }
+
+    #logo {
+        height: 40px;
+        width: 40px;
+        background-image: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHPZND5FivhjdzdmEJpRn9SZC7BmIqjqiKEQ&s');
+        background-position: center;
+        background-size: cover;
+        border-radius: 50%;
+    }
+
+    #body1 {
+        margin-top: -10px;
+        height: 650px;
+        width: 100%;
+
+        background-image: url("https://t4.ftcdn.net/jpg/05/98/30/33/360_F_598303398_D4omsCf1AmmxOP4fyygoZgiHNzdM4GEY.jpg");
+        background-position: center;
+        background-size: cover;
+        border-radius: 10px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+
+    }
+
+    #mar {
+        margin-top: -10px;
+        color: rgb(100, 96, 96);
+        text-shadow: 0.5px 0.5px 1px black, 0.5px 0.5px 1px black, 0.5px 0.5px 1ch black, 0.5px 0.5px 1px black
+    }
+
+    #inputCon {
+        height: 180px;
+        width: 350px;
+        background-color: rgb(107, 104, 104);
+        border-radius: 9px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 9px;
+        box-shadow: 1px 1px 1ch white, 1px 1px 1ch white, 1px 1px 1ch white, 1px 1px 1ch white;
+
+    }
+
+    input {
+        height: 20px;
+        width: 200px;
+        border-radius: 15px;
+        border: none;
+        box-shadow: 1px 1px 1px rgb(0, 0, 0), 1px 1px 1px rgb(0, 0, 0), 1px 1px 1px rgb(0, 0, 0), 1px 1px 1px rgb(0, 0, 0);
+    }
+
+    label {
+        margin-top: -10px;
+    }
+
+    button {
+        height: 20px;
+        width: 100px;
+        border-radius: 9px;
+        border: none;
+    }
+</style>
+
+<body>
+    <div id="navbar">
+        <div id="logoside">
+            <div id="logo"></div>
+        </div>
+        <div id="space"></div>
+        <div id="dataside">
+            <div id="home"><a href="">Home</a></div>
+            <div id="feature"><a href="">Feature</a></div>
+            <div id="login"><a href="">Login</a></div>
+            <div id="register"><a href="">Register</a></div>
+        </div>
+    </div>
+    <div id="mar">
+        <marquee behavior="" direction="right">
+            <h1>Wellcome To Gandhi Engineering College(Attendance Sheet)</h1>
+        </marquee>
+    </div>
+    <div id="body1">
+        <form action="">
+            <div id="inputCon">
+                <h3 style="margin-top: -10px;">Check Your Details</h3>
+                <label for="mailid">Enter Your Mail-Id:</label>
+                <input type="text" name="mailid" id="" placeholder="jaya@gmail.com">
+                <input type="text" placeholder="Your query">
+                <button type="submit">Request</button>
+            </div>
+        </form>
+    </div>
+</body>
+
+</html>
